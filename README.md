@@ -51,6 +51,6 @@ This project analyzes the Superstore sales dataset using MySQL. The goal is to a
 
 ## Author
 
-Mustapha Shehu
+Sani Saidu
 
 **Data Analyst | SQL | Excel | Power BI**
